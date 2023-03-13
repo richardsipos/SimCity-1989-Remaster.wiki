@@ -10,14 +10,14 @@ költségvetés kiegyensúlyozott.
 
 <p>
 <details>
-<summary>Követelmény elemzés és tervezés</summary>
+<summary><h1>Követelmény elemzés és tervezés</h1></summary>
 ![wireframe_base](uploads/4b94a0ebf6d287a73dac6aaeb22b5546/wireframe_base.png)
 
 </details>
 </p>
 <p>
 <details>
-<summary>Használati esetek</summary>
+<summary><h1>Használati esetek</h1></summary>
 <table>
 <thead>
 <tr>
@@ -312,11 +312,11 @@ költségvetés kiegyensúlyozott.
 </p>
 <p>
 <details>
-<summary>Felhasználói történetek diagram</summary>
+<summary><h1>Felhasználói történetek diagram</h1></summary>
 </details>
 </p>
 <p>
 <details>
-<summary>Osztálydiagram</summary>
+<summary><h1>Osztálydiagram</h1></summary>
 </details>
 </p>
