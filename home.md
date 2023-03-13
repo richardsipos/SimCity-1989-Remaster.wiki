@@ -1,7 +1,7 @@
 <p>
 <details>
 <summary>Követelmény elemzés és tervezés</summary>
-![wireframe_base](uploads/c1da0a0547abef11656bac3efe245886/wireframe_base.png)
+
 </details>
 </p>
 <p>
@@ -188,15 +188,15 @@
 <tr>
 <th rowspan="3">1</th>
 <th>GIVEN</th>
-<td>zónák menüpontból választottam</td>
+<td>zónára kattintottam</td>
 </tr>
 <tr>
 <th>WHEN</th>
-<td>játék folyamatban, rákattintottam egy úttal összekötött általános területre</td>
+<td>játék folyamatban</td>
 </tr>
 <tr>
 <th>THEN</th>
-<td>az adott zóna ki lesz jelölve</td>
+<td>az adott zóna információi meg lesznek jelenítve</td>
 </tr>
 </tbody>
 </table>
