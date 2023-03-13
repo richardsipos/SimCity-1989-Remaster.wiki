@@ -1,3 +1,13 @@
+<h1>Játék rövid leírása</h1>
+<p></p>
+A játékos egy jól körülhatárolt területet kap, amely négyzet alakú mezőkből áll. Ezen a területen
+építheti fel a játékos a saját városát és menedzselheti azt egy széles jogkörökkel bíró
+polgármesterként. A város leegyszerűsítve a különböző típusú zónákból (amelyeken a lakók
+automatikusan építkeznek), a játékos által külön megépítendő kiszolgáló épületekből és az ezeket
+összekötő utakból áll. A játékos célja, hogy virágzó várost fejlesszen, ahol a polgárok boldogok és a
+költségvetés kiegyensúlyozott.
+
+
 <p>
 <details>
 <summary>Követelmény elemzés és tervezés</summary>
