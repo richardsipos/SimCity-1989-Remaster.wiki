@@ -1,36 +1,206 @@
 <p>
 <details>
 <summary>Követelmény elemzés és tervezés</summary>
-<table>
-<thead>
-<tr>
-<th>As A</th>
-<td>játékos</td>
-</tr>
-</thead>
-<tbody>
-<tr>
-<th>I WANT TO</th>
-<td>új játékot indítani</td>
-</tr>
-<tr>
-<tr>
-<td>GIVEN</td>
-</tr>
-<td>
 
-- [ ] Task one
-- [ ] Task two
-
-</td>
-</tr>
-</tbody>
-</table>
 </details>
 </p>
 <p>
 <details>
 <summary>Használati esetek</summary>
+<table>
+<thead>
+<tr>
+<th colspan="2">As A</th>
+<td>játékos</td>
+</tr>
+</thead>
+<tbody>
+<tr>
+<th colspan="2">I WANT TO</th>
+<td>új játékot indítani</td>
+</tr>
+<tr>
+<th rowspan="3">1</th>
+<th>GIVEN</th>
+<td>új játék menüpontot választottam</td>
+</tr>
+<tr>
+<th>WHEN
+</th>
+<td>nincs játék folyamatban</td>
+</tr>
+<tr>
+<th>THEN</th>
+<td>a program megkérdezi a város nevét és elindítja a játékot</td>
+</tr>
+<tr>
+<th rowspan="3">2</th>
+<th>GIVEN</th>
+<td>új játék menüpontot választottam</td>
+</tr>
+<tr>
+<th>WHEN</th>
+<td>játék folyamatban</td>
+</tr>
+<tr>
+<th>THEN</th>
+<td>a program megkérdezi, biztosan befejezzük a játékot</td>
+</tr>
+</tbody>
+</table>
+
+<table>
+<thead>
+<tr>
+<th colspan="2">As A</th>
+<td>játékos</td>
+</tr>
+</thead>
+<tbody>
+<tr>
+<th colspan="2">I WANT TO</th>
+<td>játékot betölteni</td>
+</tr>
+<tr>
+<th rowspan="3">1</th>
+<th>GIVEN</th>
+<td>betöltés menüpontot választottam</td>
+</tr>
+<tr>
+<th>WHEN</th>
+<td>nincs játék folyamatban</td>
+</tr>
+<tr>
+<th>THEN</th>
+<td>a program elindítja a játékot</td>
+</tr>
+<tr>
+<th rowspan="3">2</th>
+<th>GIVEN</th>
+<td>betöltés menüpontot választottam</td>
+</tr>
+<tr>
+<th>WHEN</th>
+<td>játék folyamatban</td>
+</tr>
+<tr>
+<th>THEN</th>
+<td>a program megkérdezi, biztosan befejezzük a játékot</td>
+</tr>
+</tbody>
+</table>
+
+<table>
+<thead>
+<tr>
+<th colspan="2">As A</th>
+<td>játékos</td>
+</tr>
+</thead>
+<tbody>
+<tr>
+<th colspan="2">I WANT TO</th>
+<td>megnézni a készítők nevét</td>
+</tr>
+<tr>
+<th rowspan="3">1</th>
+<th>GIVEN</th>
+<td>készítők menüpontot választottam</td>
+</tr>
+<tr>
+<th>WHEN</th>
+<td>-</td>
+</tr>
+<tr>
+<th>THEN</th>
+<td>a készítők nevét látom</td>
+</tr>
+</tbody>
+</table>
+
+<table>
+<thead>
+<tr>
+<th colspan="2">As A</th>
+<td>játékos</td>
+</tr>
+</thead>
+<tbody>
+<tr>
+<th colspan="2">I WANT TO</th>
+<td>zónát kijelölni</td>
+</tr>
+<tr>
+<th rowspan="3">1</th>
+<th>GIVEN</th>
+<td>zónák menüpontból választottam</td>
+</tr>
+<tr>
+<th>WHEN</th>
+<td>játék folyamatban, rákattintottam egy úttal összekötött általános területre</td>
+</tr>
+<tr>
+<th>THEN</th>
+<td>az adott zóna ki lesz jelölve</td>
+</tr>
+<tr>
+<th rowspan="3">2</th>
+<th>GIVEN</th>
+<td>zónák menüpontból választottam</td>
+</tr>
+<tr>
+<th>WHEN</th>
+<td>játék folyamatban, egy már meglévő zónára kattintottam</td>
+</tr>
+<tr>
+<th>THEN</th>
+<td>az adott zóna nem lesz kijelölve</td>
+</tr>
+<tr>
+<th rowspan="3">3</th>
+<th>GIVEN</th>
+<td>zónák menüpontból választottam</td>
+</tr>
+<tr>
+<th>WHEN</th>
+<td>játék folyamatban, úttal nem összekötött általános helyre kattintok</td>
+</tr>
+<tr>
+<th>THEN</th>
+<td>zóna felépül, lakosok nem tudják használni</td>
+</tr>
+</tbody>
+</table>
+
+
+<table>
+<thead>
+<tr>
+<th colspan="2">As A</th>
+<td>játékos</td>
+</tr>
+</thead>
+<tbody>
+<tr>
+<th colspan="2">I WANT TO</th>
+<td>zóna tulajdonságait megtudni</td>
+</tr>
+<tr>
+<th rowspan="3">1</th>
+<th>GIVEN</th>
+<td>zónák menüpontból választottam</td>
+</tr>
+<tr>
+<th>WHEN</th>
+<td>játék folyamatban, rákattintottam egy úttal összekötött általános területre</td>
+</tr>
+<tr>
+<th>THEN</th>
+<td>az adott zóna ki lesz jelölve</td>
+</tr>
+</tbody>
+</table>
+
 </details>
 </p>
 <p>
