@@ -202,6 +202,102 @@
 </tbody>
 </table>
 
+<table>
+<thead>
+<tr>
+<th colspan="2">As A</th>
+<td>játékos</td>
+</tr>
+</thead>
+<tbody>
+<tr>
+<th colspan="2">I WANT TO</th>
+<td>kiszolgáló épületet építeni</td>
+</tr>
+<tr>
+<th rowspan="3">1</th>
+<th>GIVEN</th>
+<td>épületek menüpontból választottam</td>
+</tr>
+<tr>
+<th>WHEN</th>
+<td>játék folyamatban, rákattintottam egy úttal összekötött általános területre</td>
+</tr>
+<tr>
+<th>THEN</th>
+<td>az adott épület fel lesz építve</td>
+</tr>
+<tr>
+<th rowspan="3">2</th>
+<th>GIVEN</th>
+<td>épületek menüpontból választottam</td>
+</tr>
+<tr>
+<th>WHEN</th>
+<td>játék folyamatban, egy már meglévő zónára kattintottam</td>
+</tr>
+<tr>
+<th>THEN</th>
+<td>az adott épület nem lesz felépítve</td>
+</tr>
+<tr>
+<th rowspan="3">3</th>
+<th>GIVEN</th>
+<td>épületek menüpontból választottam</td>
+</tr>
+<tr>
+<th>WHEN</th>
+<td>játék folyamatban, rákattintottam egy úttal nem összekötött általános területre</td>
+</tr>
+<tr>
+<th>THEN</th>
+<td>az adott épület nem lesz felépítve</td>
+</tr>
+</tbody>
+</table>
+
+<table>
+<thead>
+<tr>
+<th colspan="2">As A</th>
+<td>játékos</td>
+</tr>
+</thead>
+<tbody>
+<tr>
+<th colspan="2">I WANT TO</th>
+<td>utat építeni</td>
+</tr>
+<tr>
+<th rowspan="3">1</th>
+<th>GIVEN</th>
+<td>épületek menüpontból választottam</td>
+</tr>
+<tr>
+<th>WHEN</th>
+<td>játék folyamatban, meglévő út mellé kattintottam</td>
+</tr>
+<tr>
+<th>THEN</th>
+<td>az út felépül</td>
+</tr>
+<tr>
+<th rowspan="3">2</th>
+<th>GIVEN</th>
+<td>épületek menüpontból választottam</td>
+</tr>
+<tr>
+<th>WHEN</th>
+<td>játék folyamatban, nem meglévő út mellé kattintottam</td>
+</tr>
+<tr>
+<th>THEN</th>
+<td>az út felépül</td>
+</tr>
+</tbody>
+</table>
+
+
 </details>
 </p>
 <p>
