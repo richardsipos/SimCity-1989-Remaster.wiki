@@ -1,7 +1,7 @@
 <p>
 <details>
 <summary>Követelmény elemzés és tervezés</summary>
-
+![wireframe_base](uploads/c1da0a0547abef11656bac3efe245886/wireframe_base.png)
 </details>
 </p>
 <p>
