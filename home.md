@@ -713,6 +713,7 @@ költségvetés kiegyensúlyozott.
 <p>
 <details>
 <summary><h3>Felhasználói történetek diagram</h3></summary>
+![use-case_new](uploads/53afe4118abc8f0cfe1d30675fd133c0/use-case_new.png)
 </details>
 </p>
 <p>
