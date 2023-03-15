@@ -18,6 +18,8 @@ költségvetés kiegyensúlyozott.
 <p>
 <details>
 <summary><h3>Használati esetek</h3></summary>
+
+</details>
 <table>
 <thead>
 <tr>
@@ -307,6 +309,405 @@ költségvetés kiegyensúlyozott.
 </tbody>
 </table>
 
+<table>
+<thead>
+<tr>
+<th colspan="2">As A</th>
+<td>játékos</td>
+</tr>
+</thead>
+<tbody>
+<tr>
+<th colspan="2">I WANT TO</th>
+<td>utat bontani</td>
+</tr>
+<tr>
+<th rowspan="3">1</th>
+<th>GIVEN</th>
+<td>bontás menüpontból választottam</td>
+</tr>
+<tr>
+<th>WHEN</th>
+<td>játék folyamatban, meglévő út mellé kattintottam</td>
+</tr>
+<tr>
+<th>THEN</th>
+<td>nem történik semmi</td>
+</tr>
+<tr>
+<th rowspan="3">2</th>
+<th>GIVEN</th>
+<td>bontás menüpontból választottam</td>
+</tr>
+<tr>
+<th>WHEN</th>
+<td>játék folyamatban, meglévő útra kattintottam, összeköttetések nem sérülnek</td>
+</tr>
+<tr>
+<th>THEN</th>
+<td>az út eltűnik</td>
+</tr>
+<tr>
+<th rowspan="3">3</th>
+<th>GIVEN</th>
+<td>bontás menüpontból választottam</td>
+</tr>
+<tr>
+<th>WHEN</th>
+<td>játék folyamatban, meglévő útra kattintottam, összeköttetések sérülnek</td>
+</tr>
+<tr>
+<th>THEN</th>
+<td>nem történik semmi</td>
+</tr>
+</tbody>
+</table>
+
+<table>
+<thead>
+<tr>
+<th colspan="2">As A</th>
+<td>játékos</td>
+</tr>
+</thead>
+<tbody>
+<tr>
+<th colspan="2">I WANT TO</th>
+<td>megtudni a statisztikáim</td>
+</tr>
+<tr>
+<th rowspan="3">1</th>
+<th>GIVEN</th>
+<td>statisztikák menüre kattintottam</td>
+</tr>
+<tr>
+<th>WHEN</th>
+<td>játék folyamatban</td>
+</tr>
+<tr>
+<th>THEN</th>
+<td>a statisztikák meg lesznek jelenítve</td>
+</tr>
+</tbody>
+</table>
+
+<table>
+<thead>
+<tr>
+<th colspan="2">As A</th>
+<td>játékos</td>
+</tr>
+</thead>
+<tbody>
+<tr>
+<th colspan="2">I WANT TO</th>
+<td>adót változtatni</td>
+</tr>
+<tr>
+<th rowspan="3">1</th>
+<th>GIVEN</th>
+<td>adók menüre kattintottam</td>
+</tr>
+<tr>
+<th>WHEN</th>
+<td>a játék folyamatban</td>
+</tr>
+<tr>
+<th>THEN</th>
+<td>az adó a kívánt értékre módosul</td>
+</tr>
+</tbody>
+</table>
+
+<table>
+<thead>
+<tr>
+<th colspan="2">As A</th>
+<td>játékos</td>
+</tr>
+</thead>
+<tbody>
+<tr>
+<th colspan="2">I WANT TO</th>
+<td>elmenteni a játékot</td>
+</tr>
+<tr>
+<th rowspan="3">1</th>
+<th>GIVEN</th>
+<td>a mentés menüpontra kattintottam</td>
+</tr>
+<tr>
+<th>WHEN</th>
+<td>játék folyamatban</td>
+</tr>
+<tr>
+<th>THEN</th>
+<td>a játék elmentődik, erről értesít</td>
+</tr>
+<tr>
+<th rowspan="3">2</th>
+<th>GIVEN</th>
+<td>a mentés menüpontra kattintottam</td>
+</tr>
+<tr>
+<th>WHEN</th>
+<td>nincs játék folyamatban</td>
+</tr>
+<tr>
+<th>THEN</th>
+<td>nem történik mentés, hibaüzenet</td>
+</tr>
+</tbody>
+</table>
+
+<table>
+<thead>
+<tr>
+<th colspan="2">As A</th>
+<td>játékos</td>
+</tr>
+</thead>
+<tbody>
+<tr>
+<th colspan="2">I WANT TO</th>
+<td>kilépni a játékból</td>
+</tr>
+<tr>
+<th rowspan="3">1</th>
+<th>GIVEN</th>
+<td>a kilépés menüpontot választottam</td>
+</tr>
+<tr>
+<th>WHEN</th>
+<td>nincs játék folyamatban</td>
+</tr>
+<tr>
+<th>THEN</th>
+<td>a program bezáródik</td>
+</tr>
+<tr>
+<th rowspan="3">2</th>
+<th>GIVEN</th>
+<td>a kilépés menüpontot választottam</td>
+</tr>
+<tr>
+<th>WHEN</th>
+<td>játék folyamatban</td>
+</tr>
+<tr>
+<th>THEN</th>
+<td>a program megkérdezi, mentjük-e az állást. majd bezáródik</td>
+</tr>
+</tbody>
+</table>
+
+<table>
+<thead>
+<tr>
+<th colspan="2">As A</th>
+<td>játékos</td>
+</tr>
+</thead>
+<tbody>
+<tr>
+<th colspan="2">I WANT TO</th>
+<td>időt állítani</td>
+</tr>
+<tr>
+<th rowspan="3">1</th>
+<th>GIVEN</th>
+<td>az idő módosító gombra kattintottam</td>
+</tr>
+<tr>
+<th>WHEN</th>
+<td>játék folyamatban</td>
+</tr>
+<tr>
+<th>THEN</th>
+<td>az idő telése a következő fokozatra ugrik</td>
+</tr>
+<tr>
+<th rowspan="3">2</th>
+<th>GIVEN</th>
+<td>az idő megállító gombra nyomtam</td>
+</tr>
+<tr>
+<th>WHEN</th>
+<td>játék folyamatban</td>
+</tr>
+<tr>
+<th>THEN</th>
+<td>a játék megáll</td>
+</tr>
+</tbody>
+</table>
+
+
+<table>
+<thead>
+<tr>
+<th colspan="2">As A</th>
+<td>játékos</td>
+</tr>
+</thead>
+<tbody>
+<tr>
+<th colspan="2">I WANT TO</th>
+<td>zónát visszaminősíteni</td>
+</tr>
+<tr>
+<th rowspan="3">1</th>
+<th>GIVEN</th>
+<td>zónát kiválasztottam </td>
+</tr>
+<tr>
+<th>WHEN</th>
+<td>nincs épület a zónán</td>
+</tr>
+<tr>
+<th>THEN</th>
+<td>a felugró ablakban visszaminősítem a zónát, visszakapok pénzt</td>
+</tr>
+<tr>
+<th rowspan="3">2</th>
+<th>GIVEN</th>
+<td>zónát kiválasztottam</td>
+</tr>
+<tr>
+<th>WHEN</th>
+<td>van épület a zónán</td>
+</tr>
+<tr>
+<th>THEN</th>
+<td>a felugró ablakban visszaminősítem a zónát kérdés után, pénzt veszítek, lakók elégedettsége csökken</td>
+</tr>
+</tbody>
+</table>
+
+
+<table>
+<thead>
+<tr>
+<th colspan="2">As A</th>
+<td>játékos</td>
+</tr>
+</thead>
+<tbody>
+<tr>
+<th colspan="2">I WANT TO</th>
+<td>villanyvezetéket/póznát építeni</td>
+</tr>
+<tr>
+<th rowspan="3">1</th>
+<th>GIVEN</th>
+<td>kiválasztottam az építési menüből a vezetéket/póznát</td>
+</tr>
+<tr>
+<th>WHEN</th>
+<td>árammal ellátott és ellátatlan területek közé építem</td>
+</tr>
+<tr>
+<th>THEN</th>
+<td>a vezeték/pózna megépül, az áram tovább terjed</td>
+</tr>
+<tr>
+<th rowspan="3">2</th>
+<th>GIVEN</th>
+<td>kiválasztottam az építési menüből a vezetéket/póznát</td>
+</tr>
+<tr>
+<th>WHEN</th>
+<td>van épület a zónán, ahova építeni szeretném</td>
+</tr>
+<tr>
+<th>THEN</th>
+<td>a vezeték nem épül fel</td>
+</tr>
+</tbody>
+</table>
+
+
+<table>
+<thead>
+<tr>
+<th colspan="2">As A</th>
+<td>játékos</td>
+</tr>
+</thead>
+<tbody>
+<tr>
+<th colspan="2">I WANT TO</th>
+<td>stadiont építeni</td>
+</tr>
+<tr>
+<th rowspan="3">1</th>
+<th>GIVEN</th>
+<td>kiválasztottam az építési menüből a stadiont</td>
+</tr>
+<tr>
+<th>WHEN</th>
+<td>általános területre építem</td>
+</tr>
+<tr>
+<th>THEN</th>
+<td>megépül, a lakosok elégedettek lesznek a hatókörében</td>
+</tr>
+<tr>
+<th rowspan="3">2</th>
+<th>GIVEN</th>
+<td>kiválasztottam az építési menüből a stadiont</td>
+</tr>
+<tr>
+<th>WHEN</th>
+<td>már beépített/zóna területre kattintok</td>
+</tr>
+<tr>
+<th>THEN</th>
+<td>nem épül fel</td>
+</tr>
+</tbody>
+</table>
+
+<table>
+<thead>
+<tr>
+<th colspan="2">As A</th>
+<td>játékos</td>
+</tr>
+</thead>
+<tbody>
+<tr>
+<th colspan="2">I WANT TO</th>
+<td>rendőrséget építeni</td>
+</tr>
+<tr>
+<th rowspan="3">1</th>
+<th>GIVEN</th>
+<td>kiválasztottam az építési menüből a rendőrséget</td>
+</tr>
+<tr>
+<th>WHEN</th>
+<td>általános területre építem</td>
+</tr>
+<tr>
+<th>THEN</th>
+<td>megépül, a lakosok elégedettek lesznek a hatókörében</td>
+</tr>
+<tr>
+<th rowspan="3">2</th>
+<th>GIVEN</th>
+<td>kiválasztottam az építési menüből a rendőrséget</td>
+</tr>
+<tr>
+<th>WHEN</th>
+<td>már beépített/zóna területre kattintok</td>
+</tr>
+<tr>
+<th>THEN</th>
+<td>nem épül fel</td>
+</tr>
+</tbody>
+</table>
 
 </details>
 </p>
