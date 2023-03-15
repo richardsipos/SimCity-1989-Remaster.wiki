@@ -19,7 +19,6 @@ költségvetés kiegyensúlyozott.
 <details>
 <summary><h3>Használati esetek</h3></summary>
 
-</details>
 <table>
 <thead>
 <tr>
