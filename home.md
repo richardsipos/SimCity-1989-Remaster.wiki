@@ -13,15 +13,14 @@ költségvetés kiegyensúlyozott.
 <summary><h3>Követelmény elemzés és tervezés</h3></summary>
 
 ### Funkcionális követelmények:
-- Betöltés
-- Új játékot indítani
-- Kilépés
-- (credits)
 
 ### Játék előtt:
-- Nevet adni a városnak
-- Pályaválasztás
-- Játék betöltés
+- Betöltés
+- Új játékot indítani
+  - Nevet adni a városnak
+- Credits
+- Kilépés
+
 
 ### Játék közben:
 - Zónák kijelölése
@@ -29,15 +28,15 @@ költségvetés kiegyensúlyozott.
 - Utak építése
 - Épületek lebontása, zónák törlése/módosítása
 - Villanypózna építés
-- Bevétel/kiadás-t megnézi
-- Hitelt vesz fel
-- Boldogság szintet megnézi
-- Idő telését módosítja
-- Játék mentés
+- Bevétel/kiadás-t megnézni
+- Boldogság szintet megnézni
+- Adót módosítani
+- Idő telését módosítani
+- Játék mentése
 
 ### Játék végén:
-- Statisztikát megnézi
-- Új játék/kilépés
+- Statisztikát megnézni
+- Új játékot indítani/kilépni
 
 ### Nem funkcionális:
 - Stabil futás, megfelelő sebességgel
