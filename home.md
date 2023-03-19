@@ -754,5 +754,6 @@ költségvetés kiegyensúlyozott.
 <p>
 <details>
 <summary><h3>Osztálydiagram</h3></summary>
+![UML_diagram.svg](uploads/7cc17fd5dc088cfc624249a9594108b7/UML_diagram.svg)
 </details>
 </p>
