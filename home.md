@@ -16,13 +16,12 @@ költségvetés kiegyensúlyozott.
 - Betöltés
 - Új játékot indítani
 - Kilépés
-- (súgó megnyitása)
 - (credits)
 
 ### Játék előtt:
 - Nevet adni a városnak
-- (nehézség választás)
 - Pályaválasztás
+- Játék betöltés
 
 ### Játék közben:
 - Zónák kijelölése
@@ -33,13 +32,19 @@ költségvetés kiegyensúlyozott.
 - Bevétel/kiadás-t megnézi
 - Hitelt vesz fel
 - Boldogság szintet megnézi
-- Idő telését modosítja
+- Idő telését módosítja
+- Játék mentés
 
 ### Játék végén:
 - Statisztikát megnézi
 - Új játék/kilépés
 
-###Wireframe mockup
+### Nem funkcionális:
+- Stabil futás, megfelelő sebességgel
+- Egyszerű kezelhetőség (nem igényel szaktudást a felhasználó részéről)
+- Hordozhatóság (nem igényel telepítést)
+
+### Wireframe mockup
 
 ![wireframe_progress](uploads/370a7cf7d3ccee0db6c4abeba7f143e8/wireframe_progress.png)
 
