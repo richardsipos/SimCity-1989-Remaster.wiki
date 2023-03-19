@@ -12,16 +12,7 @@ költségvetés kiegyensúlyozott.
 <details>
 <summary><h3>Követelmény elemzés és tervezés</h3></summary>
 
-## Funkcionális követelmények:
-- Oktatás (1 pont)
-- Nyugdíj (0.5 pont)
-- Perzisztencia (0.5 pont)
-- Áramellátás (1 pont)
-- Metropolisz (0.5 pont)
-- Konfliktusos bontás (0.5 pont)
-
-## Felhasználói történetek
-### Általánosan (bármikor) megtehető:
+### Funkcionális követelmények:
 - Betöltés
 - Új játékot indítani
 - Kilépés
@@ -48,7 +39,8 @@ költségvetés kiegyensúlyozott.
 - Statisztikát megnézi
 - Új játék/kilépés
 
-##Wireframe mockup
+###Wireframe mockup
+
 ![wireframe_progress](uploads/370a7cf7d3ccee0db6c4abeba7f143e8/wireframe_progress.png)
 
 </details>
