@@ -42,6 +42,7 @@ költségvetés kiegyensúlyozott.
 - Stabil futás, megfelelő sebességgel
 - Egyszerű kezelhetőség (nem igényel szaktudást a felhasználó részéről)
 - Hordozhatóság (nem igényel telepítést)
+- OOP elv, Java programnyelv, NetBeans és IntelliJ fejlesztői környezetek
 
 ### Wireframe mockup
 
