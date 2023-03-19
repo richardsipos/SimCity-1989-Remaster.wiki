@@ -46,7 +46,7 @@ költségvetés kiegyensúlyozott.
 
 ### Wireframe mockup
 
-![wireframe_progress](uploads/370a7cf7d3ccee0db6c4abeba7f143e8/wireframe_progress.png)
+![6dcd5848ccc246f6bb8e6bdbd3943d14](uploads/9f757125d53cc1b597b77f78865e99f0/6dcd5848ccc246f6bb8e6bdbd3943d14.png)
 
 </details>
 </p>
