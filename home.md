@@ -7,7 +7,7 @@ automatikusan építkeznek), a játékos által külön megépítendő kiszolgá
 összekötő utakból áll. A játékos célja, hogy virágzó várost fejlesszen, ahol a polgárok boldogok és a
 költségvetés kiegyensúlyozott.
 
-## Megvalósított részfeledatok:
+### Megvalósított részfeledatok:
 
 * Oktatás (1 pont)
 * Nyugdíj (0.5 pont)
