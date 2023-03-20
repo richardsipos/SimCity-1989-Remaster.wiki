@@ -77,12 +77,12 @@ költségvetés kiegyensúlyozott.
 <tr>
 <th rowspan="3">1</th>
 <th>GIVEN</th>
-<td>új játék menüpontot választottam</td>
+<td>nincs játék folyamatban</td>
 </tr>
 <tr>
 <th>WHEN
 </th>
-<td>nincs játék folyamatban</td>
+<td>új játék menüpontot választottam</td>
 </tr>
 <tr>
 <th>THEN</th>
@@ -91,11 +91,11 @@ költségvetés kiegyensúlyozott.
 <tr>
 <th rowspan="3">2</th>
 <th>GIVEN</th>
-<td>új játék menüpontot választottam</td>
+<td>játék folyamatban</td>
 </tr>
 <tr>
 <th>WHEN</th>
-<td>játék folyamatban</td>
+<td>új játék menüpontot választottam</td>
 </tr>
 <tr>
 <th>THEN</th>
@@ -119,11 +119,11 @@ költségvetés kiegyensúlyozott.
 <tr>
 <th rowspan="3">1</th>
 <th>GIVEN</th>
-<td>betöltés menüpontot választottam</td>
+<td>nincs játék folyamatban</td>
 </tr>
 <tr>
 <th>WHEN</th>
-<td>nincs játék folyamatban</td>
+<td>betöltés menüpontot választottam</td>
 </tr>
 <tr>
 <th>THEN</th>
@@ -132,11 +132,11 @@ költségvetés kiegyensúlyozott.
 <tr>
 <th rowspan="3">2</th>
 <th>GIVEN</th>
-<td>betöltés menüpontot választottam</td>
+<td>játék folyamatban</td>
 </tr>
 <tr>
 <th>WHEN</th>
-<td>játék folyamatban</td>
+<td>betöltés menüpontot választottam</td>
 </tr>
 <tr>
 <th>THEN</th>
@@ -160,11 +160,11 @@ költségvetés kiegyensúlyozott.
 <tr>
 <th rowspan="3">1</th>
 <th>GIVEN</th>
-<td>készítők menüpontot választottam</td>
+<td>-</td>
 </tr>
 <tr>
 <th>WHEN</th>
-<td>-</td>
+<td>készítők menüpontot választottam</td>
 </tr>
 <tr>
 <th>THEN</th>
@@ -188,11 +188,11 @@ költségvetés kiegyensúlyozott.
 <tr>
 <th rowspan="3">1</th>
 <th>GIVEN</th>
-<td>zónák menüpontból választottam</td>
+<td>játék folyamatban, rákattintottam egy úttal összekötött általános területre</td>
 </tr>
 <tr>
 <th>WHEN</th>
-<td>játék folyamatban, rákattintottam egy úttal összekötött általános területre</td>
+<td>zónák menüpontból választottam</td>
 </tr>
 <tr>
 <th>THEN</th>
@@ -201,11 +201,11 @@ költségvetés kiegyensúlyozott.
 <tr>
 <th rowspan="3">2</th>
 <th>GIVEN</th>
-<td>zónák menüpontból választottam</td>
+<td>játék folyamatban, egy már meglévő zónára kattintottam</td>
 </tr>
 <tr>
 <th>WHEN</th>
-<td>játék folyamatban, egy már meglévő zónára kattintottam</td>
+<td>zónák menüpontból választottam</td>
 </tr>
 <tr>
 <th>THEN</th>
@@ -214,11 +214,11 @@ költségvetés kiegyensúlyozott.
 <tr>
 <th rowspan="3">3</th>
 <th>GIVEN</th>
-<td>zónák menüpontból választottam</td>
+<td>játék folyamatban, úttal nem összekötött általános helyre kattintok</td>
 </tr>
 <tr>
 <th>WHEN</th>
-<td>játék folyamatban, úttal nem összekötött általános helyre kattintok</td>
+<td>zónák menüpontból választottam</td>
 </tr>
 <tr>
 <th>THEN</th>
@@ -243,11 +243,11 @@ költségvetés kiegyensúlyozott.
 <tr>
 <th rowspan="3">1</th>
 <th>GIVEN</th>
-<td>zónára kattintottam</td>
+<td>játék folyamatban</td>
 </tr>
 <tr>
 <th>WHEN</th>
-<td>játék folyamatban</td>
+<td>zónára kattintottam</td>
 </tr>
 <tr>
 <th>THEN</th>
@@ -271,11 +271,11 @@ költségvetés kiegyensúlyozott.
 <tr>
 <th rowspan="3">1</th>
 <th>GIVEN</th>
-<td>épületek menüpontból választottam</td>
+<td>játék folyamatban, rákattintottam egy úttal összekötött általános területre</td>
 </tr>
 <tr>
 <th>WHEN</th>
-<td>játék folyamatban, rákattintottam egy úttal összekötött általános területre</td>
+<td>épületek menüpontból választottam</td>
 </tr>
 <tr>
 <th>THEN</th>
@@ -284,11 +284,11 @@ költségvetés kiegyensúlyozott.
 <tr>
 <th rowspan="3">2</th>
 <th>GIVEN</th>
-<td>épületek menüpontból választottam</td>
+<td>játék folyamatban, egy már meglévő zónára kattintottam</td>
 </tr>
 <tr>
 <th>WHEN</th>
-<td>játék folyamatban, egy már meglévő zónára kattintottam</td>
+<td>épületek menüpontból választottam</td>
 </tr>
 <tr>
 <th>THEN</th>
@@ -297,11 +297,11 @@ költségvetés kiegyensúlyozott.
 <tr>
 <th rowspan="3">3</th>
 <th>GIVEN</th>
-<td>épületek menüpontból választottam</td>
+<td>játék folyamatban, rákattintottam egy úttal nem összekötött általános területre</td>
 </tr>
 <tr>
 <th>WHEN</th>
-<td>játék folyamatban, rákattintottam egy úttal nem összekötött általános területre</td>
+<td>épületek menüpontból választottam</td>
 </tr>
 <tr>
 <th>THEN</th>
@@ -325,11 +325,11 @@ költségvetés kiegyensúlyozott.
 <tr>
 <th rowspan="3">1</th>
 <th>GIVEN</th>
-<td>épületek menüpontból választottam</td>
+<td>játék folyamatban, rákattintottam egy úttal nem összekötött általános területre</td>
 </tr>
 <tr>
 <th>WHEN</th>
-<td>játék folyamatban, meglévő út mellé kattintottam</td>
+<td>épületek menüpontból választottam</td>
 </tr>
 <tr>
 <th>THEN</th>
@@ -338,11 +338,11 @@ költségvetés kiegyensúlyozott.
 <tr>
 <th rowspan="3">2</th>
 <th>GIVEN</th>
-<td>épületek menüpontból választottam</td>
+<td>játék folyamatban, nem meglévő út mellé kattintottam</td>
 </tr>
 <tr>
 <th>WHEN</th>
-<td>játék folyamatban, nem meglévő út mellé kattintottam</td>
+<td>épületek menüpontból választottam</td>
 </tr>
 <tr>
 <th>THEN</th>
@@ -350,7 +350,7 @@ költségvetés kiegyensúlyozott.
 </tr>
 </tbody>
 </table>
-
+IDÁIG JUTOTTAM ^^
 <table>
 <thead>
 <tr>
