@@ -60,7 +60,7 @@ költségvetés kiegyensúlyozott.
 </p>
 <p>
 <details>
-<summary><h3>Használati esetek</h3></summary>
+<summary><h3>Felhasználói történetek</h3></summary>
 
 <table>
 <thead>
@@ -755,7 +755,7 @@ IDÁIG JUTOTTAM ^^
 </p>
 <p>
 <details>
-<summary><h3>Felhasználói történetek diagram</h3></summary>
+<summary><h3>Használati eset diagram</h3></summary>
 ![use-case_new](uploads/53afe4118abc8f0cfe1d30675fd133c0/use-case_new.png)
 </details>
 </p>
