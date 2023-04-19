@@ -404,7 +404,7 @@ költségvetés kiegyensúlyozott.
 </tr>
 </tbody>
 </table>
-idáig
+
 <table>
 <thead>
 <tr>
@@ -420,11 +420,11 @@ idáig
 <tr>
 <th rowspan="3">1</th>
 <th>GIVEN</th>
-<td>statisztikák menüre kattintottam</td>
+<td>játék folaymatban</td>
 </tr>
 <tr>
 <th>WHEN</th>
-<td>játék folyamatban</td>
+<td>statisztikák menüre kattintottam</td>
 </tr>
 <tr>
 <th>THEN</th>
@@ -448,11 +448,11 @@ idáig
 <tr>
 <th rowspan="3">1</th>
 <th>GIVEN</th>
-<td>adók menüre kattintottam</td>
+<td>játék folyamatban</td>
 </tr>
 <tr>
 <th>WHEN</th>
-<td>a játék folyamatban</td>
+<td>adók menüre kattintottam</td>
 </tr>
 <tr>
 <th>THEN</th>
@@ -476,11 +476,11 @@ idáig
 <tr>
 <th rowspan="3">1</th>
 <th>GIVEN</th>
-<td>a mentés menüpontra kattintottam</td>
+<td>játék folyamatban</td>
 </tr>
 <tr>
 <th>WHEN</th>
-<td>játék folyamatban</td>
+<td>a mentés menüpontra kattintottam</td>
 </tr>
 <tr>
 <th>THEN</th>
@@ -489,11 +489,11 @@ idáig
 <tr>
 <th rowspan="3">2</th>
 <th>GIVEN</th>
-<td>a mentés menüpontra kattintottam</td>
+<td>nincs játék folyamatban</td>
 </tr>
 <tr>
 <th>WHEN</th>
-<td>nincs játék folyamatban</td>
+<td>a mentés menüpontra kattintottam</td>
 </tr>
 <tr>
 <th>THEN</th>
@@ -517,11 +517,11 @@ idáig
 <tr>
 <th rowspan="3">1</th>
 <th>GIVEN</th>
-<td>a kilépés menüpontot választottam</td>
+<td>nincs játék folyamatban</td>
 </tr>
 <tr>
 <th>WHEN</th>
-<td>nincs játék folyamatban</td>
+<td>a kilépés menüpontot választottam</td>
 </tr>
 <tr>
 <th>THEN</th>
@@ -530,11 +530,11 @@ idáig
 <tr>
 <th rowspan="3">2</th>
 <th>GIVEN</th>
-<td>a kilépés menüpontot választottam</td>
+<td>játék folyamatban</td>
 </tr>
 <tr>
 <th>WHEN</th>
-<td>játék folyamatban</td>
+<td>a kilépés menüpontot választottam</td>
 </tr>
 <tr>
 <th>THEN</th>
@@ -558,11 +558,11 @@ idáig
 <tr>
 <th rowspan="3">1</th>
 <th>GIVEN</th>
-<td>az idő módosító gombra kattintottam</td>
+<td>játék folyamatban</td>
 </tr>
 <tr>
 <th>WHEN</th>
-<td>játék folyamatban</td>
+<td>az idő módosító gombra kattintottam</td>
 </tr>
 <tr>
 <th>THEN</th>
@@ -571,11 +571,11 @@ idáig
 <tr>
 <th rowspan="3">2</th>
 <th>GIVEN</th>
-<td>az idő megállító gombra nyomtam</td>
+<td>játék folyamatban</td>
 </tr>
 <tr>
 <th>WHEN</th>
-<td>játék folyamatban</td>
+<td>az idő megállító gombra nyomtam</td>
 </tr>
 <tr>
 <th>THEN</th>
@@ -600,11 +600,11 @@ idáig
 <tr>
 <th rowspan="3">1</th>
 <th>GIVEN</th>
-<td>zónát kiválasztottam </td>
+<td>nincs épület a zónán</td>
 </tr>
 <tr>
 <th>WHEN</th>
-<td>nincs épület a zónán</td>
+<td>zónát kiválasztottam</td>
 </tr>
 <tr>
 <th>THEN</th>
@@ -613,11 +613,11 @@ idáig
 <tr>
 <th rowspan="3">2</th>
 <th>GIVEN</th>
-<td>zónát kiválasztottam</td>
+<td>van épület a zónán</td>
 </tr>
 <tr>
 <th>WHEN</th>
-<td>van épület a zónán</td>
+<td>zónát kiválasztottam</td>
 </tr>
 <tr>
 <th>THEN</th>
