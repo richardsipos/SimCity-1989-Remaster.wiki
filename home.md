@@ -275,7 +275,7 @@ költségvetés kiegyensúlyozott.
 </tr>
 <tr>
 <th>WHEN</th>
-<td>épületek menüpontból választottam</td>
+<td>épületek menüpontból adott épületet választottam</td>
 </tr>
 <tr>
 <th>THEN</th>
@@ -288,7 +288,7 @@ költségvetés kiegyensúlyozott.
 </tr>
 <tr>
 <th>WHEN</th>
-<td>épületek menüpontból választottam</td>
+<td>épületek menüpontból adott épületet választottam</td>
 </tr>
 <tr>
 <th>THEN</th>
@@ -301,7 +301,7 @@ költségvetés kiegyensúlyozott.
 </tr>
 <tr>
 <th>WHEN</th>
-<td>épületek menüpontból választottam</td>
+<td>épületek menüpontból adott épületet választottam</td>
 </tr>
 <tr>
 <th>THEN</th>
@@ -329,7 +329,7 @@ költségvetés kiegyensúlyozott.
 </tr>
 <tr>
 <th>WHEN</th>
-<td>épületek menüpontból választottam</td>
+<td>épületek menüpontból utat választottam</td>
 </tr>
 <tr>
 <th>THEN</th>
@@ -342,7 +342,7 @@ költségvetés kiegyensúlyozott.
 </tr>
 <tr>
 <th>WHEN</th>
-<td>épületek menüpontból választottam</td>
+<td>épületek menüpontból utat választottam</td>
 </tr>
 <tr>
 <th>THEN</th>
@@ -350,7 +350,7 @@ költségvetés kiegyensúlyozott.
 </tr>
 </tbody>
 </table>
-IDÁIG JUTOTTAM ^^
+
 <table>
 <thead>
 <tr>
@@ -366,11 +366,11 @@ IDÁIG JUTOTTAM ^^
 <tr>
 <th rowspan="3">1</th>
 <th>GIVEN</th>
-<td>bontás menüpontból választottam</td>
+<td>játék folyamatban, meglévő út mellé kattintottam</td>
 </tr>
 <tr>
 <th>WHEN</th>
-<td>játék folyamatban, meglévő út mellé kattintottam</td>
+<td>bontás menüpontot választottam</td>
 </tr>
 <tr>
 <th>THEN</th>
@@ -379,11 +379,11 @@ IDÁIG JUTOTTAM ^^
 <tr>
 <th rowspan="3">2</th>
 <th>GIVEN</th>
-<td>bontás menüpontból választottam</td>
+<td>játék folyamatban, meglévő útra kattintottam, összeköttetések nem sérülnek</td>
 </tr>
 <tr>
 <th>WHEN</th>
-<td>játék folyamatban, meglévő útra kattintottam, összeköttetések nem sérülnek</td>
+<td>bontás menüpontot választottam</td>
 </tr>
 <tr>
 <th>THEN</th>
@@ -392,11 +392,11 @@ IDÁIG JUTOTTAM ^^
 <tr>
 <th rowspan="3">3</th>
 <th>GIVEN</th>
-<td>bontás menüpontból választottam</td>
+<td>játék folyamatban, meglévő útra kattintottam, összeköttetések sérülnek</td>
 </tr>
 <tr>
 <th>WHEN</th>
-<td>játék folyamatban, meglévő útra kattintottam, összeköttetések sérülnek</td>
+<td>bontás menüpontot választottam</td>
 </tr>
 <tr>
 <th>THEN</th>
@@ -404,7 +404,7 @@ IDÁIG JUTOTTAM ^^
 </tr>
 </tbody>
 </table>
-
+idáig
 <table>
 <thead>
 <tr>
