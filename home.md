@@ -14,21 +14,18 @@ költségvetés kiegyensúlyozott.
 * Perzisztencia (0.5 pont)
 * Áramellátás (1 pont)
 * Metropolisz (0.5 pont)
-* Konfliktusos bontás (0.5 pont)
 
 <p>
 <details>
 <summary><h3>Követelmény elemzés és tervezés</h3></summary>
 
 ### Funkcionális követelmények:
-
 ### Játék előtt:
 - Betöltés
 - Új játékot indítani
-  - Nevet adni a városnak
+- Nevet adni a városnak
 - Credits
 - Kilépés
-
 
 ### Játék közben:
 - Zónák kijelölése
@@ -38,8 +35,7 @@ költségvetés kiegyensúlyozott.
 - Villanypózna építés
 - Bevétel/kiadás-t megnézni
 - Boldogság szintet megnézni
-- Adót módosítani
-- Idő telését módosítani
+- Idő sebességét módosítani
 - Játék mentése
 
 ### Játék végén:
