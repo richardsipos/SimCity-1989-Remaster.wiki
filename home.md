@@ -125,19 +125,6 @@ költségvetés kiegyensúlyozott.
 <th>THEN</th>
 <td>a program elindítja a játékot</td>
 </tr>
-<tr>
-<th rowspan="3">2</th>
-<th>GIVEN</th>
-<td>játék folyamatban</td>
-</tr>
-<tr>
-<th>WHEN</th>
-<td>betöltés menüpontot választottam</td>
-</tr>
-<tr>
-<th>THEN</th>
-<td>a program megkérdezi, biztosan befejezzük a játékot</td>
-</tr>
 </tbody>
 </table>
 
@@ -290,19 +277,6 @@ költségvetés kiegyensúlyozott.
 <th>THEN</th>
 <td>az adott épület nem lesz felépítve</td>
 </tr>
-<tr>
-<th rowspan="3">3</th>
-<th>GIVEN</th>
-<td>játék folyamatban, rákattintottam egy úttal nem összekötött általános területre</td>
-</tr>
-<tr>
-<th>WHEN</th>
-<td>épületek menüpontból adott épületet választottam</td>
-</tr>
-<tr>
-<th>THEN</th>
-<td>az adott épület nem lesz felépítve</td>
-</tr>
 </tbody>
 </table>
 
@@ -321,7 +295,7 @@ költségvetés kiegyensúlyozott.
 <tr>
 <th rowspan="3">1</th>
 <th>GIVEN</th>
-<td>játék folyamatban, rákattintottam egy úttal nem összekötött általános területre</td>
+<td>játék folyamatban, rákattintottam egy út mellé kattintottam</td>
 </tr>
 <tr>
 <th>WHEN</th>
@@ -342,7 +316,7 @@ költségvetés kiegyensúlyozott.
 </tr>
 <tr>
 <th>THEN</th>
-<td>az út felépül</td>
+<td>az út nem épül fel</td>
 </tr>
 </tbody>
 </table>
@@ -439,34 +413,6 @@ költségvetés kiegyensúlyozott.
 <tbody>
 <tr>
 <th colspan="2">I WANT TO</th>
-<td>adót változtatni</td>
-</tr>
-<tr>
-<th rowspan="3">1</th>
-<th>GIVEN</th>
-<td>játék folyamatban</td>
-</tr>
-<tr>
-<th>WHEN</th>
-<td>adók menüre kattintottam</td>
-</tr>
-<tr>
-<th>THEN</th>
-<td>az adó a kívánt értékre módosul</td>
-</tr>
-</tbody>
-</table>
-
-<table>
-<thead>
-<tr>
-<th colspan="2">As A</th>
-<td>játékos</td>
-</tr>
-</thead>
-<tbody>
-<tr>
-<th colspan="2">I WANT TO</th>
 <td>elmenteni a játékot</td>
 </tr>
 <tr>
@@ -480,20 +426,7 @@ költségvetés kiegyensúlyozott.
 </tr>
 <tr>
 <th>THEN</th>
-<td>a játék elmentődik, erről értesít</td>
-</tr>
-<tr>
-<th rowspan="3">2</th>
-<th>GIVEN</th>
-<td>nincs játék folyamatban</td>
-</tr>
-<tr>
-<th>WHEN</th>
-<td>a mentés menüpontra kattintottam</td>
-</tr>
-<tr>
-<th>THEN</th>
-<td>nem történik mentés, hibaüzenet</td>
+<td>a játék állapota mentésre kerül</td>
 </tr>
 </tbody>
 </table>
@@ -522,19 +455,6 @@ költségvetés kiegyensúlyozott.
 <tr>
 <th>THEN</th>
 <td>a program bezáródik</td>
-</tr>
-<tr>
-<th rowspan="3">2</th>
-<th>GIVEN</th>
-<td>játék folyamatban</td>
-</tr>
-<tr>
-<th>WHEN</th>
-<td>a kilépés menüpontot választottam</td>
-</tr>
-<tr>
-<th>THEN</th>
-<td>a program megkérdezi, mentjük-e az állást. majd bezáródik</td>
 </tr>
 </tbody>
 </table>
@@ -617,11 +537,10 @@ költségvetés kiegyensúlyozott.
 </tr>
 <tr>
 <th>THEN</th>
-<td>a felugró ablakban visszaminősítem a zónát kérdés után, pénzt veszítek, lakók elégedettsége csökken</td>
+<td>nem történik semmi</td>
 </tr>
 </tbody>
 </table>
-
 
 <table>
 <thead>
