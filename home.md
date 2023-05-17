@@ -49,8 +49,8 @@ költségvetés kiegyensúlyozott.
 - OOP elv, Java programnyelv, NetBeans és IntelliJ fejlesztői környezetek
 
 ### Wireframe mockup
+![wireframe_new](uploads/c60bd0cc6d92aa7d2fdd85463fa2ea9b/wireframe_new.png)
 
-![6dcd5848ccc246f6bb8e6bdbd3943d14](uploads/9f757125d53cc1b597b77f78865e99f0/6dcd5848ccc246f6bb8e6bdbd3943d14.png)
 
 </details>
 </p>
