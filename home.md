@@ -49,8 +49,24 @@ költségvetés kiegyensúlyozott.
 - OOP elv, Java programnyelv, NetBeans és IntelliJ fejlesztői környezetek
 
 ### Wireframe mockup
-![wireframe_new](uploads/c60bd0cc6d92aa7d2fdd85463fa2ea9b/wireframe_new.png)
+![wireframee](uploads/750761764cc1f19c58a52bd9892b09bb/wireframee.png)
 
+### Képek a játékból
+
+## Splash menü
+![screen1](uploads/f02d269120678b9875290a1697f42217/screen1.png)
+
+## Új játék indítása után
+![screen2](uploads/be607ba823482b3360f7de81dcd73f0f/screen2.png)
+
+## Alakuló kisváros
+![screen3](uploads/9771ca9e7857eca84d804a9cd73954b8/screen3.png)
+
+## Különböző oldalmenük
+![screen4combined](uploads/5dd671aabca114803327862f43c8eab5/screen4combined.png)
+
+## Haladó kisváros és egy adott zóna statisztikái
+![screen5](uploads/810591d72e2f50238732d6fa7f30afeb/screen5.png)
 
 </details>
 </p>
