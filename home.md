@@ -694,5 +694,7 @@ költségvetés kiegyensúlyozott.
 <details>
 <summary><h3>Osztálydiagram</h3></summary>
 ![UML_diagram.svg](uploads/7cc17fd5dc088cfc624249a9594108b7/UML_diagram.svg)
+##Végleges osztálydiagram
+![Game](uploads/3f8b13b4581d873e56924043286a8a32/Game.png)
 </details>
 </p>
