@@ -693,7 +693,8 @@ költségvetés kiegyensúlyozott.
 <p>
 <details>
 <summary><h3>Osztálydiagram</h3></summary>
-![UML_Class_Diagram_final](https://github.com/richardsipos/SimCity-1989-Remaster/assets/91522250/fe42c772-f009-45fc-814c-6b03ba303fc7)
+![](![UML_Class_Diagram_final](https://github.com/richardsipos/SimCity-1989-Remaster/assets/91522250/fe42c772-f009-45fc-814c-6b03ba303fc7))
+
 
 </details>
 </p>
