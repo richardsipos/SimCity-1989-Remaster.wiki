@@ -689,11 +689,9 @@ költségvetés kiegyensúlyozott.
 <summary><h3>Használati eset diagram</h3></summary>
 </details>
 </p>
-![use_case_final](https://github.com/richardsipos/SimCity-1989-Remaster/assets/91522250/bf993c01-775a-490f-bc84-61d691adbf24)
 
 <p>
 <details>
 <summary><h3>Osztálydiagram</h3></summary>
 </details>
 </p>
-![UML_Class_Diagram_final](https://github.com/richardsipos/SimCity-1989-Remaster/assets/91522250/90181544-88e7-427f-853d-62c429436fae)
