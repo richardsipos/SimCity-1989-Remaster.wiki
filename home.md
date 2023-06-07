@@ -687,7 +687,7 @@ költségvetés kiegyensúlyozott.
 <p>
 <details>
 <summary><h3>Használati eset diagram</h3></summary>
-![use-case_edit](uploads/f140decf3cda8578480f666789b01e90/use-case_edit.jpg)
+![](Documentation/use-case_new.png)
 </details>
 </p>
 <p>
